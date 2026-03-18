@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            background-color: black;
+        }
+
+        .contents{
+            width:600px;
+            color: white;
+            border-color: red;
+        }
+
+        #formBody{
+            color: white;
+            display: flex;
+            justify-content: center;
+            width: 800px;
+        }
+    </style>
+
+    <title>Form</title>
+</head>
+<body>
+
+    <fieldset id="formBody">
+        <legend>Form</legend>
+
+        <form id="reg_form">
+            <fieldset class="contents">
+                <legend>Name</legend>
+                name: <input type="text" id="name" name="name">
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>Email</legend>
+                Email: <input type="email" id="email" name="email">
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>Age</legend>
+                Age: <input type="number" id="age" name="age">
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>DOB</legend>
+                DOB: <input type="date" id="dob" name="dob">
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>Gender</legend>
+                Male<input type="radio" id="male" name="Gender"><br>
+                Female<input type="radio" id="female" name="Gender"><br>
+                Other<input type="radio" id="other" name="Gender"><br>
+            </fieldset><br>
+
+
+            <fieldset class="contents">
+                <legend>Picture upload</legend>
+                Upload file: <input type="file" id="file" name="file">
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>Whats your favorite color?</legend>
+                <input type="color" id="favorite_color" name="favorite_color">
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>Phone number</legend>
+                phone number:<input type="tel" id="phone" name="phone">
+            </fieldset>
+
+            <fieldset class="contents">
+                <legend>What position are you applying for?</legend>
+                <select name="Position" id="position">
+                    <option value="FE">Frontend Developer</option>
+                    <option value="BE">Backend Developer</option>
+                    <option value="ME">Mobile Developer</option>
+                </select>
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>Your expected salary range</legend>
+                Range:<input type="range" id="range" name="range" max="100000" step="10000">
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>What month is it</legend>
+                Month<input type="month" id ="month" name="month">
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>Week</legend>
+                Week:<input type="week" id="week" name="week">
+            </fieldset><br>
+
+            <fieldset class="contents">
+                <legend>What time is it</legend>
+                Time:<input type="time" id="time" name="time">
+            </fieldset><br>
+
+
+            <fieldset class="contents">
+                <legend>DateTime</legend>
+                DateTime:<input type="datetime-local" id="datetime" name="datetime">
+            </fieldset><br>
+
+
+            <fieldset class="contents">
+                <legend>Give the link of your facebook profile</legend>
+                <input type="url" id="facebook" name="facebook">
+            </fieldset>
+
+            <fieldset class="contents">
+                <legend>Password</legend>
+                Password:<input type="password" id="password" name="password"><br>
+                Confirm Password:<input type="password" id="confirm_password" name="confirm_password">
+            </fieldset><br>
+
+
+            <fieldset class="contents">
+                <legend>Terms and Conditions</legend>
+                <input type="checkbox" id="terms" name="terms">
+                <label for="terms">I agree to the terms and conditions</label>
+            </fieldset><br>
+
+            <input type="reset" id="reset" value="Reset">
+            <input type="submit" id="submit" value="Submit">
+            <input type="button" id="save" value="Save">
+
+        </form>
+    </fieldset>
+    <script src="script.js"></script>
+
+    
+</body>
+</html>
